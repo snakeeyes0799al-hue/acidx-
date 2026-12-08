@@ -1,0 +1,6 @@
+{
+  "name": "Nairobi Thread",
+  "description": "Kenyan clothing brand launch studio with ready-to-run ads, AI creative scripting, beginner sourcing advice, and KES pricing tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

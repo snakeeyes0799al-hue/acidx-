@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="studio-shell">
+  <aside class="studio-sidebar">
+    <div class="brand-lockup">
+      <div class="brand-name">{{ app_name }}</div>
+      <div class="brand-tag">{{ tagline }}</div>
+    </div>
+    <nav class="studio-nav" id="studio-nav">
+      <button data-view="dashboard" class="active">Dashboard</button>
+      <button data-view="products">Product Library</button>
+      <button data-view="brand-kit">Brand Kit</button>
+      <button data-view="copywriter">Copywriter</button>
+      <button data-view="image-ads">Image Ad Creator</button>
+      <button data-view="video-ads">Video Ad Creator</button>
+      <button data-view="testing-lab">Creative Testing Lab</button>
+      <button data-view="hook-cta">Hook & CTA Lab</button>
+      <button data-view="competitor">Competitor Intel</button>
+      <button data-view="campaigns">Campaign Planner</button>
+      <button data-view="ab-tracker">A/B & Winner Tracker</button>
+      <button data-view="calculator">Profit & ROAS Calc</button>
+      <button data-view="analytics">Analytics & CSV</button>
+      <button data-view="calendar">Campaign Calendar</button>
+      <button data-view="tracking">Tracking & Projects</button>
+      <button data-view="audiences">Audience Intelligence</button>
+      <button data-view="mockups">Mockup Studio</button>
+      <button data-view="seo">SEO Intelligence</button>
+      <button data-view="retargeting">Retargeting Planner</button>
+      <button data-view="trends">Trend Radar</button>
+      <button data-view="social-content">Content Factory</button>
+      <button data-view="funnel">Sales Funnel</button>
+      <button data-view="brand-checker">Brand Checker</button>
+      <button data-view="forecasting">Revenue Forecasting</button>
+      <button data-view="strategist">Marketing Strategist</button>
+      <button data-view="launch-simulator">Launch Simulator</button>
+      <button data-view="command-centre">Business Command Centre</button>
+      <button data-view="pricing-lab">Offer & Pricing Lab</button>
+      <button data-view="creative-autopilot">Creative Autopilot</button>
+      <button data-view="landing-page">Landing Page Optimiser</button>
+      <button data-view="ad-fatigue">Ad Fatigue Detector</button>
+      <button data-view="review-intel">Review Intelligence</button>
+      <button data-view="influencers">Influencer Collabs</button>
+      <button data-view="attribution">Attribution & UTM</button>
+      <button data-view="orders">Order Management</button>
+      <button data-view="crm">Customer CRM</button>
+      <button data-view="retention">Retention Engine</button>
+      <button data-view="email-studio">Email Marketing</button>
+      <button data-view="workflows">Auto Workflows</button>
+      <button data-view="launch-manager">Launch Manager</button>
+      <button data-view="support-desk">Customer Support</button>
+      <button data-view="growth-intel">Growth Intelligence</button>
+      <button data-view="integrations">Integrations & Backup</button>
+    </nav>
+    <div class="sidebar-footer">
+      <button id="backup-db-btn" class="btn-secondary">Download SQLite Backup</button>
+    </div>
+  </aside>
+
+  <main class="studio-main">
+    <header class="studio-topbar">
+      <div id="topbar-title" class="topbar-title">Overview Dashboard</div>
+      <div class="topbar-actions">
+        <a href="/api/analytics/export.csv" class="btn-secondary">Export CSV</a>
+        <button id="quick-refresh-btn" class="btn-acid">Refresh Studio</button>
+      </div>
+    </header>
+    <section id="workspace-root" class="workspace-root"></section>
+  </main>
+</div>
+{% endblock %}
